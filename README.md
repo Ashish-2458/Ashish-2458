@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 - 🔭 I’m currently working on AI & ML
-- 🌱 I’m currently learning Gen AI
+- ⚡ Research Master Data Science (HSBI)
 - 👯 I’m looking to collaborate on Projects 
 - 💬 Ask me about AI 
 - 📫 How to reach me: maurya21ashish@gmail.com
