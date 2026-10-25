@@ -1,10 +1,15 @@
 ## Hi there 👋
 
-- 🔭 I’m currently working on AI & ML
-- ⚡ Research Master Data Science (HSBI)
-- 👯 I’m looking to collaborate on Projects 
-- 💬 Ask me about AI 
-- 📫 How to reach me: maurya21ashish@gmail.com
+# Hi there 👋
+
+🎓 Research Master’s Student in Data Science at Hochschule Bielefeld (HSBI), Germany  
+🤖 Exploring AI, Machine Learning, LLMs, and Scientific Computing  
+🔬 Working on a **Simulation Copilot** for dialogue-based materials modeling and simulation  
+🐍 Currently strengthening my Python, Data Science, and research skills  
+🤝 Open to collaborating on AI/ML, LLM, and research-oriented projects  
+📫 Reach me at: [maurya21ashish@gmail.com](mailto:maurya21ashish@gmail.com)
+
+
 
 
 <!--
